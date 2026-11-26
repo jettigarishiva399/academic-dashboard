@@ -1,0 +1,350 @@
+{
+  "schema_version": 2,
+  "students": [
+    {
+      "student_id": "STU101",
+      "student_name": "Aarav Sharma"
+    },
+    {
+      "student_id": "STU102",
+      "student_name": "Diya Nair"
+    },
+    {
+      "student_id": "STU103",
+      "student_name": "Rohan Verma"
+    },
+    {
+      "student_id": "STU104",
+      "student_name": "Sneha Reddy"
+    },
+    {
+      "student_id": "STU105",
+      "student_name": "Karthik Rao"
+    },
+    {
+      "student_id": "STU106",
+      "student_name": "Ananya Iyer"
+    },
+    {
+      "student_id": "STU107",
+      "student_name": "Vikram Joshi"
+    },
+    {
+      "student_id": "STU108",
+      "student_name": "Meera Kulkarni"
+    },
+    {
+      "student_id": "STU109",
+      "student_name": "Aditya Menon"
+    },
+    {
+      "student_id": "STU110",
+      "student_name": "Priya Das"
+    },
+    {
+      "student_id": "STU111",
+      "student_name": "Siddharth Patel"
+    },
+    {
+      "student_id": "STU112",
+      "student_name": "Neha Gupta"
+    }
+  ],
+  "subjects": [
+    "Chemistry",
+    "Computer Science",
+    "English",
+    "Mathematics",
+    "Physics"
+  ],
+  "records": [
+    {
+      "student_id": "STU101",
+      "subject": "Mathematics",
+      "exam_type": "Midterm",
+      "marks_obtained": 95.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-10-12"
+    },
+    {
+      "student_id": "STU101",
+      "subject": "Physics",
+      "exam_type": "Midterm",
+      "marks_obtained": 88.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-10-14"
+    },
+    {
+      "student_id": "STU101",
+      "subject": "Computer Science",
+      "exam_type": "Lab",
+      "marks_obtained": 100.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-10-16"
+    },
+    {
+      "student_id": "STU102",
+      "subject": "Mathematics",
+      "exam_type": "Midterm",
+      "marks_obtained": 78.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-10-12"
+    },
+    {
+      "student_id": "STU102",
+      "subject": "Physics",
+      "exam_type": "Midterm",
+      "marks_obtained": 82.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-10-14"
+    },
+    {
+      "student_id": "STU102",
+      "subject": "English",
+      "exam_type": "Midterm",
+      "marks_obtained": 91.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-10-15"
+    },
+    {
+      "student_id": "STU103",
+      "subject": "Mathematics",
+      "exam_type": "Midterm",
+      "marks_obtained": 40.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-10-12"
+    },
+    {
+      "student_id": "STU103",
+      "subject": "Physics",
+      "exam_type": "Midterm",
+      "marks_obtained": 34.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-10-14"
+    },
+    {
+      "student_id": "STU103",
+      "subject": "Chemistry",
+      "exam_type": "Midterm",
+      "marks_obtained": 45.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-10-17"
+    },
+    {
+      "student_id": "STU104",
+      "subject": "Computer Science",
+      "exam_type": "Midterm",
+      "marks_obtained": 94.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-10-16"
+    },
+    {
+      "student_id": "STU104",
+      "subject": "Mathematics",
+      "exam_type": "Midterm",
+      "marks_obtained": 89.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-10-12"
+    },
+    {
+      "student_id": "STU104",
+      "subject": "Chemistry",
+      "exam_type": "Midterm",
+      "marks_obtained": 76.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-10-17"
+    },
+    {
+      "student_id": "STU105",
+      "subject": "Physics",
+      "exam_type": "Midterm",
+      "marks_obtained": 28.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-10-14"
+    },
+    {
+      "student_id": "STU105",
+      "subject": "Mathematics",
+      "exam_type": "Midterm",
+      "marks_obtained": 39.5,
+      "max_marks": 100.0,
+      "date_recorded": "2026-10-12"
+    },
+    {
+      "student_id": "STU105",
+      "subject": "English",
+      "exam_type": "Midterm",
+      "marks_obtained": 64.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-10-15"
+    },
+    {
+      "student_id": "STU106",
+      "subject": "Computer Science",
+      "exam_type": "Quiz",
+      "marks_obtained": 48.0,
+      "max_marks": 50.0,
+      "date_recorded": "2026-10-20"
+    },
+    {
+      "student_id": "STU106",
+      "subject": "Physics",
+      "exam_type": "Midterm",
+      "marks_obtained": 73.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-10-14"
+    },
+    {
+      "student_id": "STU106",
+      "subject": "Chemistry",
+      "exam_type": "Midterm",
+      "marks_obtained": 81.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-10-17"
+    },
+    {
+      "student_id": "STU107",
+      "subject": "Mathematics",
+      "exam_type": "Midterm",
+      "marks_obtained": 0.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-10-12"
+    },
+    {
+      "student_id": "STU107",
+      "subject": "English",
+      "exam_type": "Midterm",
+      "marks_obtained": 55.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-10-15"
+    },
+    {
+      "student_id": "STU107",
+      "subject": "Computer Science",
+      "exam_type": "Midterm",
+      "marks_obtained": 61.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-10-16"
+    },
+    {
+      "student_id": "STU108",
+      "subject": "Chemistry",
+      "exam_type": "Midterm",
+      "marks_obtained": 92.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-10-17"
+    },
+    {
+      "student_id": "STU108",
+      "subject": "Physics",
+      "exam_type": "Midterm",
+      "marks_obtained": 85.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-10-14"
+    },
+    {
+      "student_id": "STU108",
+      "subject": "English",
+      "exam_type": "Midterm",
+      "marks_obtained": 88.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-10-15"
+    },
+    {
+      "student_id": "STU109",
+      "subject": "Mathematics",
+      "exam_type": "Final",
+      "marks_obtained": 67.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-11-05"
+    },
+    {
+      "student_id": "STU109",
+      "subject": "Computer Science",
+      "exam_type": "Final",
+      "marks_obtained": 84.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-11-07"
+    },
+    {
+      "student_id": "STU109",
+      "subject": "Physics",
+      "exam_type": "Final",
+      "marks_obtained": 59.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-11-06"
+    },
+    {
+      "student_id": "STU110",
+      "subject": "English",
+      "exam_type": "Final",
+      "marks_obtained": 79.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-11-08"
+    },
+    {
+      "student_id": "STU110",
+      "subject": "Chemistry",
+      "exam_type": "Final",
+      "marks_obtained": 68.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-11-09"
+    },
+    {
+      "student_id": "STU110",
+      "subject": "Mathematics",
+      "exam_type": "Final",
+      "marks_obtained": 74.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-11-05"
+    },
+    {
+      "student_id": "STU111",
+      "subject": "Physics",
+      "exam_type": "Final",
+      "marks_obtained": 41.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-11-06"
+    },
+    {
+      "student_id": "STU111",
+      "subject": "Chemistry",
+      "exam_type": "Final",
+      "marks_obtained": 37.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-11-09"
+    },
+    {
+      "student_id": "STU111",
+      "subject": "Computer Science",
+      "exam_type": "Final",
+      "marks_obtained": 72.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-11-07"
+    },
+    {
+      "student_id": "STU112",
+      "subject": "Mathematics",
+      "exam_type": "Final",
+      "marks_obtained": 98.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-11-05"
+    },
+    {
+      "student_id": "STU112",
+      "subject": "Physics",
+      "exam_type": "Final",
+      "marks_obtained": 91.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-11-06"
+    },
+    {
+      "student_id": "STU112",
+      "subject": "Computer Science",
+      "exam_type": "Final",
+      "marks_obtained": 96.0,
+      "max_marks": 100.0,
+      "date_recorded": "2026-11-07"
+    }
+  ]
+}

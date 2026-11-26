@@ -1,0 +1,37 @@
+student_id,student_name,subject,marks_obtained,max_marks,exam_type,date_recorded
+STU101,Aarav Sharma,Mathematics,95.0,100.0,Midterm,2026-10-12
+STU101,Aarav Sharma,Physics,88.0,100.0,Midterm,2026-10-14
+STU101,Aarav Sharma,Computer Science,100.0,100.0,Lab,2026-10-16
+STU102,Diya Nair,Mathematics,78.0,100.0,Midterm,2026-10-12
+STU102,Diya Nair,Physics,82.0,100.0,Midterm,2026-10-14
+STU102,Diya Nair,English,91.0,100.0,Midterm,2026-10-15
+STU103,Rohan Verma,Mathematics,40.0,100.0,Midterm,2026-10-12
+STU103,Rohan Verma,Physics,34.0,100.0,Midterm,2026-10-14
+STU103,Rohan Verma,Chemistry,45.0,100.0,Midterm,2026-10-17
+STU104,Sneha Reddy,Computer Science,94.0,100.0,Midterm,2026-10-16
+STU104,Sneha Reddy,Mathematics,89.0,100.0,Midterm,2026-10-12
+STU104,Sneha Reddy,Chemistry,76.0,100.0,Midterm,2026-10-17
+STU105,Karthik Rao,Physics,28.0,100.0,Midterm,2026-10-14
+STU105,Karthik Rao,Mathematics,39.5,100.0,Midterm,2026-10-12
+STU105,Karthik Rao,English,64.0,100.0,Midterm,2026-10-15
+STU106,Ananya Iyer,Computer Science,48.0,50.0,Quiz,2026-10-20
+STU106,Ananya Iyer,Physics,73.0,100.0,Midterm,2026-10-14
+STU106,Ananya Iyer,Chemistry,81.0,100.0,Midterm,2026-10-17
+STU107,Vikram Joshi,Mathematics,0.0,100.0,Midterm,2026-10-12
+STU107,Vikram Joshi,English,55.0,100.0,Midterm,2026-10-15
+STU107,Vikram Joshi,Computer Science,61.0,100.0,Midterm,2026-10-16
+STU108,Meera Kulkarni,Chemistry,92.0,100.0,Midterm,2026-10-17
+STU108,Meera Kulkarni,Physics,85.0,100.0,Midterm,2026-10-14
+STU108,Meera Kulkarni,English,88.0,100.0,Midterm,2026-10-15
+STU109,Aditya Menon,Mathematics,67.0,100.0,Final,2026-11-05
+STU109,Aditya Menon,Computer Science,84.0,100.0,Final,2026-11-07
+STU109,Aditya Menon,Physics,59.0,100.0,Final,2026-11-06
+STU110,Priya Das,English,79.0,100.0,Final,2026-11-08
+STU110,Priya Das,Chemistry,68.0,100.0,Final,2026-11-09
+STU110,Priya Das,Mathematics,74.0,100.0,Final,2026-11-05
+STU111,Siddharth Patel,Physics,41.0,100.0,Final,2026-11-06
+STU111,Siddharth Patel,Chemistry,37.0,100.0,Final,2026-11-09
+STU111,Siddharth Patel,Computer Science,72.0,100.0,Final,2026-11-07
+STU112,Neha Gupta,Mathematics,98.0,100.0,Final,2026-11-05
+STU112,Neha Gupta,Physics,91.0,100.0,Final,2026-11-06
+STU112,Neha Gupta,Computer Science,96.0,100.0,Final,2026-11-07

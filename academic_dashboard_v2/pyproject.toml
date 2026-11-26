@@ -1,0 +1,23 @@
+[project]
+name = "academic-performance-dashboard"
+version = "2.0.0"
+description = "Academic Performance Dashboard - CLI + Streamlit app for marks analytics"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 140
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["config", "models", "validators", "storage", "repository", "analytics", "visualizer"]
+
+[tool.coverage.run]
+omit = ["app.py", "main.py", "tests/*"]
